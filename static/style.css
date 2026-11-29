@@ -1,0 +1,286 @@
+/* ==========================================
+   AI SMART SURVEILLANCE SYSTEM
+   PROFESSIONAL DARK UI THEME
+========================================== */
+
+:root {
+    --background: #080f1e;
+    --surface: #111c30;
+    --surface-light: #1b2a43;
+    --border: #293b56;
+    --primary: #0ea5e9;
+    --secondary: #2563eb;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+}
+
+/* MAIN BACKGROUND */
+.stApp {
+    background: var(--background) !important;
+    color: var(--text) !important;
+}
+
+[data-testid="stAppViewContainer"] {
+    background: var(--background) !important;
+}
+
+[data-testid="stMain"] {
+    background: var(--background) !important;
+}
+
+.main .block-container {
+    padding-top: 2rem;
+    max-width: 1400px;
+}
+
+/* TEXT */
+h1, h2, h3, h4 {
+    color: #38bdf8 !important;
+    font-weight: 700 !important;
+}
+
+p, label, li {
+    color: var(--text) !important;
+}
+
+/* SIDEBAR */
+[data-testid="stSidebar"] {
+    background: #101b30 !important;
+    border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] > div {
+    background: #101b30 !important;
+}
+
+[data-testid="stSidebar"] * {
+    color: var(--text);
+}
+
+/* SIDEBAR RADIO NAVIGATION */
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    background: var(--surface-light);
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 5px;
+    border: 1px solid transparent;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background: #263c5c;
+    border-color: var(--primary);
+}
+
+/* ALL BUTTONS */
+.stButton > button,
+.stDownloadButton > button,
+.stFormSubmitButton > button,
+[data-testid="stBaseButton-secondary"],
+[data-testid="stBaseButton-primary"] {
+    background: linear-gradient(135deg, #0284c7, #2563eb) !important;
+    color: #ffffff !important;
+    border: 1px solid #38bdf8 !important;
+    border-radius: 10px !important;
+    padding: 10px 20px !important;
+    font-weight: 600 !important;
+    transition: 0.25s ease !important;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover,
+.stFormSubmitButton > button:hover {
+    background: linear-gradient(135deg, #0891b2, #1d4ed8) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(14, 165, 233, 0.25);
+}
+
+/* INPUT FIELDS */
+.stTextInput input,
+.stTextArea textarea,
+.stNumberInput input,
+[data-baseweb="input"] input {
+    background: #17243a !important;
+    color: #ffffff !important;
+    border: 1px solid #38516f !important;
+    border-radius: 8px !important;
+}
+
+/* SELECT BOX */
+[data-baseweb="select"] > div {
+    background: #17243a !important;
+    color: white !important;
+    border-color: #38516f !important;
+}
+
+[data-baseweb="select"] input {
+    color: white !important;
+}
+
+/* SELECT DROPDOWN */
+[data-baseweb="popover"],
+[data-baseweb="menu"] {
+    background: #17243a !important;
+}
+
+[role="option"] {
+    background: #17243a !important;
+    color: white !important;
+}
+
+[role="option"]:hover {
+    background: #263c5c !important;
+}
+
+/* FILE UPLOADER */
+[data-testid="stFileUploader"] {
+    background: #111c30 !important;
+    border: 1px dashed #38bdf8 !important;
+    border-radius: 12px !important;
+    padding: 15px !important;
+}
+
+[data-testid="stFileUploader"] section {
+    background: #17243a !important;
+    border-radius: 10px !important;
+}
+
+[data-testid="stFileUploader"] button {
+    background: #075985 !important;
+    color: white !important;
+}
+
+/* METRIC CARDS */
+[data-testid="stMetric"] {
+    background: linear-gradient(145deg, #172554, #1e293b) !important;
+    border: 1px solid #334155 !important;
+    border-radius: 12px !important;
+    padding: 18px !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #38bdf8 !important;
+    font-weight: 800 !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #cbd5e1 !important;
+}
+
+/* TABS */
+.stTabs [data-baseweb="tab-list"] {
+    background: #111c30 !important;
+    border-radius: 10px;
+    gap: 8px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background: #17243a !important;
+    color: #e2e8f0 !important;
+    border-radius: 8px !important;
+}
+
+.stTabs [aria-selected="true"] {
+    background: #075985 !important;
+    color: white !important;
+}
+
+/* EXPANDERS */
+[data-testid="stExpander"] {
+    background: #111c30 !important;
+    border: 1px solid #334155 !important;
+    border-radius: 10px !important;
+}
+
+[data-testid="stExpander"] summary {
+    color: #38bdf8 !important;
+}
+
+/* DATA TABLE */
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+    background: #111c30 !important;
+    border: 1px solid #334155 !important;
+    border-radius: 10px !important;
+}
+
+/* ALERTS */
+[data-testid="stAlert"] {
+    border-radius: 10px !important;
+}
+
+/* CHECKBOX AND RADIO */
+[data-testid="stCheckbox"] label,
+[data-testid="stRadio"] label {
+    color: #e2e8f0 !important;
+}
+
+/* SLIDERS */
+[data-testid="stSlider"] {
+    color: #38bdf8 !important;
+}
+
+/* IMAGE DISPLAY */
+[data-testid="stImage"] {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* PROGRESS BAR */
+[data-testid="stProgressBar"] > div > div {
+    background: #0ea5e9 !important;
+}
+
+/* DIVIDER */
+hr {
+    border-color: #293b56 !important;
+}
+
+/* CUSTOM DASHBOARD CARDS */
+.dashboard-card {
+    background: linear-gradient(145deg, #172554, #111c30);
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 22px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    border-color: #0ea5e9;
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+.dashboard-footer {
+    text-align: center;
+    color: #94a3b8;
+    padding: 25px;
+    margin-top: 40px;
+    border-top: 1px solid #293b56;
+    font-size: 13px;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #080f1e;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+    .main .block-container {
+        padding: 1rem;
+    }
+
+    h1 {
+        font-size: 25px !important;
+    }
+}

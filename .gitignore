@@ -1,0 +1,19 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private test images and videos
+dataset/*
+
+# Generated surveillance results
+outputs/*
+
+# Downloaded duplicate model
+/yolov8n.pt
